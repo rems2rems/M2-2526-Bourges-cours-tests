@@ -1,7 +1,7 @@
 
 export type Participant = {
     name : string
-    partner : string | null
+    partner? : string
 }
 export type Tournament = {
     name : string,
@@ -15,3 +15,11 @@ export function createTournament(name : string) : Tournament {
         participants : []
     }
 }
+
+export function startTournament(tournament: Tournament): void {
+    if (tournament.participants.length < 3) {
+        throw new Error("At least 3 participants required");
+    }
+    tournament.status = "pools";
+}
+

@@ -1,6 +1,6 @@
 import { expect } from "chai";
 import { describe, it } from "node:test";
-import { isLeap } from "../../src/leap.ts";
+import { isLeap } from "#leap";
 
 describe("leap year",()=>{
     it("must return true for year 2024",()=>{
