@@ -9,7 +9,7 @@
     "skipLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "#app/*": ["src/*","test/*"]
+      "#/*": ["src/*","test/*"]
     },
     "types": ["node", "chai"]
   },
